@@ -1,4 +1,4 @@
-# Simulation d'un Écosystème Numérique
+# Simulation d'un Écosystème Numérique.
 
 Ce projet consiste en une simulation d'écosystème dynamique et interactif, modélisant les interactions biologiques et écologiques entre des espèces vivantes et leur environnement. Développé en Java, le projet intègre des principes avancés de programmation orientée objet et offre une visualisation intuitive grâce à JavaFX.
 
