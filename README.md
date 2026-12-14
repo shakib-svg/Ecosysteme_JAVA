@@ -1,4 +1,18 @@
-# Simulation d'un Écosystème Numérique.
+<div align="center">
+
+# 🌿 Simulation d'un Écosystème Numérique
+
+**Simulation orientée objet d'un écosystème (forêt, océan, air) avec interface JavaFX.**
+
+*An object-oriented ecosystem simulation in Java, with a JavaFX interface.*
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX%2021-0D1117?style=for-the-badge)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![OOP](https://img.shields.io/badge/POO-F59E0B?style=for-the-badge)
+
+</div>
 
 Ce projet consiste en une simulation d'écosystème dynamique et interactif, modélisant les interactions biologiques et écologiques entre des espèces vivantes et leur environnement. Développé en Java, le projet intègre des principes avancés de programmation orientée objet et offre une visualisation intuitive grâce à JavaFX.
 
@@ -13,7 +27,6 @@ Ce projet consiste en une simulation d'écosystème dynamique et interactif, mod
 6. [Guide d'Utilisation](#guide-dutilisation)
 7. [Tests et Qualité](#tests-et-qualité)
 8. [Auteurs et Contributions](#auteurs-et-contributions)
-9. [Licence](#licence)
 
 --- 
 
@@ -37,7 +50,7 @@ Les utilisateurs peuvent interagir avec la simulation à travers :
 ### Modélisation des Espèces Vivantes
 - **Espèces terrestres :** Ours, loups, humains.
 - **Espèces aquatiques :** Requins, poissons.
-- **Espèces volantes :** Canaris, aigles.
+- **Espèces volantes :** Canaris, corbeaux.
 - Les espèces disposent de comportements spécifiques : déplacement, reproduction, détection des prédateurs, sommeil.
 
 ### Interfaces Utilisateurs
@@ -78,27 +91,32 @@ Le projet est organisé en plusieurs packages :
 ## Installation et Démarrage
 
 ### Prérequis
-Assurez-vous d'avoir les éléments suivants installés sur votre machine :
-- **Java JDK** (version 8 ou supérieure)
-- **Maven** pour la gestion des dépendances
-- **IntelliJ IDEA** ou un autre IDE compatible
-- **Git** (pour cloner le dépôt)
+- **JDK 21** et **Maven** (le wrapper `mvnw` est fourni)
+- **JavaFX 21** (récupéré par Maven)
+- IntelliJ IDEA recommandé
 
-### Étapes d'Installation
+### Lancer le projet
 
-1. **Cloner le dépôt**
-   Ouvrez un terminal et exécutez la commande suivante pour cloner le dépôt Git :
-   ```bash
-   git clone https://github.com/shakib-svg/Ecosyteme_java.git
-## Installation et Démarrage
+```bash
+git clone https://github.com/shakib-svg/Ecosysteme_JAVA.git
+cd Ecosysteme_JAVA/lastversion/ecosyteme/projectFX3/projectFX
+./mvnw test        # exécuter les tests unitaires
+```
 
-### Importer le projet
-- Ouvrez le projet dans IntelliJ IDEA.
-- Configurez Maven pour télécharger les dépendances automatiquement.
+Puis, dans IntelliJ IDEA (projet Maven importé) :
+- **`MainApp.java`** → interface graphique JavaFX
+- **`Main.java`** → version en ligne de commande
 
-### Exécuter le projet
-- Naviguez vers le fichier `Main.java`.
-- Cliquez sur `Run` pour lancer la simulation.
+### Structure du code
+
+```text
+src/main/java/com/example/projectfx/
+├── ecosystem/   # Environment, Forest, Ocean, Air, Ecosystem
+├── species/     # Species, Herbivore, Carnivore, Omnivore, Bear, Wolf, Rabbit, Shark, Fish, Crow, Canari, Human…
+├── resources/   # Resource, Grass, Algae, Fruits
+├── interfaces/  # Movable, Consumable, Reproducible, Sleepable
+└── exceptions/  # EcosystemException
+```
 
 ---
 
